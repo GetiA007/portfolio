@@ -1,0 +1,213 @@
+
+    .home {
+        background-color: #283044;
+        color: #ebf5ee;
+        height: 110vh;
+    }
+
+    .second {
+        background-color: #283044;
+        color: #ebf5ee;
+
+    }
+
+    .third {
+        background-color: #283044;
+        color: #ebf5ee;
+        height: 120vh;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .fourth {
+        background-color: #283044;
+        color: #ebf5ee;
+        height: 100vh;
+    }
+
+    .h1 {
+        text-align: center;
+        font-size: 50px;
+        padding-top: 250px;
+        padding-right: 400px;
+
+    }
+
+    .para {
+        text-align: center;
+        font-size: 30px;
+        padding-top: 20px;
+        padding-right: 400px;
+    }
+
+    .image {
+        height: 280px;
+        display: inline-flex;
+        position: absolute;
+        top: 28%;
+        left: 70%;
+        border: dashed;
+    }
+
+    .first {
+        background-color: #ebf5ee;
+        border-radius: 70px;
+        font-size: 20px;
+        font-family: math;
+        padding: 30px;
+        margin-top: 40px;
+    }
+
+    .container {
+        display: grid;
+
+    }
+
+    .second {
+        font-size: 3rem;
+        text-align: center;
+        padding: clamp(5em,100%);
+        flex-wrap:wrap;
+        margin: 0;
+    }
+
+    .card1, .card2, .card3 {
+        background-color: #f4f1f1;
+        color: #151550;
+        margin: 80px;
+        min-height: 15rem;
+        min-width: 10rem;
+        border-radius: 50px;
+        font-size: 2rem;
+        flex-wrap: wrap;
+
+
+    }
+
+    .skill {
+        font-size: 40px;
+        justify-content: center;
+        padding-top: 20px;
+    }
+
+    .toolkit {
+        font-size: 30px;
+        padding-left: 90px;
+        padding-right: 90px;
+        padding-top: 40px;
+        text-align: center;
+    }
+
+    .html, .css, .python {
+        height: 8rem;
+        width: 16rem;
+        text-align: center;
+        background-color: #ebf5ee;
+        color: #283044;
+        border: none;
+        border-radius: 40px;
+        padding: 3rem;
+        font-size: 1.8rem;
+        display: inline-flex;
+        margin-right: 50px;
+        margin-top: 2rem;
+    }
+
+    .project {
+        text-align: center;
+        background-color: #ebf5ee;
+        color: #283044;
+        margin-top: 2rem;
+        padding: 48px;
+        font-size: 1.3rem;
+    }
+
+    .P1_2 {
+        display: inline-flex;
+        justify-content:space-around ;
+    }
+
+    .Wo, .We {
+        background-color: #283044;
+        color: #ebf5ee;
+        height: 2rem;
+        width: 10rem;
+        margin-top: 0.3rem;
+        margin-right: 6rem;
+        text-align: center;
+        padding: 4rem;
+        font-size: 2rem;
+        border-radius: 30px;
+        position: relative;
+    }
+
+    .bloom {
+        font-size: 50px;
+        text-align: center;
+        padding: 30px;
+    }
+    .page{
+        position: relative;
+        transform: revert;
+        display:flex;
+        padding: 10px;
+    }
+    .Comment{
+        padding: 30px;
+        justify-items: right;
+
+    }
+    .comm{
+        height: 60px;
+        width: 400px;
+        border: #284b63;
+        border-radius: 40px;
+        padding: clamp(50%,200px);
+        text-align: center;
+        margin-right: 20px;
+    }
+    .email{
+        height: 60px;
+        width: 400px;
+        border: #284b63;
+        border-radius: 40px;
+        text-align: center;
+        padding: clamp(50%,200px);
+    }
+    .mss{
+        height: 240px;
+        width: 830px;
+        padding: clamp(50%,200px);
+        margin-top: 30px;
+        border: #284b63;
+        text-align: center;
+        border-radius: 40px;
+    }
+    .send{
+      height: 60px;
+      width: 830px;
+      margin-top: 30px;
+        background-color:#284b63 ;
+        border: #284b63;
+        border-radius: 40px;
+        text-align: center;
+        color: #ebf5ee;
+    }
+    .drop {
+        font-size: 32px;
+        width: 1800px;
+        margin-left: 5rem;
+    }
+    .link{
+        height: 150px;
+        width:500px;
+        background-color:#8b786d ;
+        border: none;
+        border-radius: 40px;
+        font-size: 20px;
+        color: #ebf5ee;
+    }
+    .insta, .linkd{
+        margin-right: 20px;
+        margin-top: 20px;
+    }
